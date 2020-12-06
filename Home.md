@@ -5,5 +5,5 @@ Lista dostępnych API
 | --- | --- | --- | --- | --- |
 |`POST` | `localhost:8011/account/users` | Stwórz nowego użytkownika| --- |Zrealizowano w podstawowym zakresie |
 |`POST` | `localhost:8011/account/login` | Zaloguj się | --- |Zrealizowano w podstawowym zakresie |
-|`GET` | `localhost:8011/search/countries` | Zwraca listę dostępnych krajów jakie obsługuje aplikacja | [Opis szczegółowy](https://github.com/bartoszkordek/CovidTracker/wiki/API-description) |Do zrobienia |
+|`GET` | `localhost:8011/search/countries` | Zwraca listę dostępnych krajów jakie obsługuje aplikacja | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/API-description) |Do zrobienia |
 
