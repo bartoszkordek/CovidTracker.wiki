@@ -4,6 +4,7 @@ Aplikacja zwraca dane dla podanego kraju - dla całego okresu.\
 ### Opis działania: 
 
 Odpowiedź:
+```
 [
    {
         "Country": "Poland",
@@ -15,3 +16,4 @@ Odpowiedź:
         "Date": "date"
     }
 ]
+```
