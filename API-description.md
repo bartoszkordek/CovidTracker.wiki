@@ -9,3 +9,8 @@ Zwraca listę dostępnych krajów jakie obsługuje aplikacja.\
 1. Serwis **search ** oczekuje na odpowiedzi. Po przekroczeniu limitu czasu ignoruje odpowiedź z danego serwisu nasłuchującego.
 1. Po otrzymaniu odpowiedzi serwis **search ** łączy/scala otrzymane odpowiedz eliminując powtórzenia.
 1. Wysłanie odpowiedzi do klienta
+
+## http://localhost:8011/search/:country
+### Opis 
+Aplikacja zwraca dane dla podanego kraju - dla całego okresu.\
+### Opis działania: 
