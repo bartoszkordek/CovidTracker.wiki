@@ -3,9 +3,12 @@
 Aplikacja zwraca listę z danymi dla podanego kraju dla całego okresu.
 ### Opis działania: 
 
-Odpowiedź:
+//TO DO
+
+### Odpowiedź:
 ```
-[
+{
+ [
    {
         "Country": "theCountry",
         "CountryCode": "theCountryCode",
@@ -15,5 +18,6 @@ Odpowiedź:
         "Active": NumberOfActive,
         "Date": "theDate"
     }
-]
+ ]
+}
 ```
