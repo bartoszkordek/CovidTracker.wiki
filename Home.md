@@ -11,4 +11,4 @@ Lista dostępnych API
 |`GET` | `localhost:8011/search/countries` | Zwraca listę dostępnych krajów jakie obsługuje aplikacja | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-countries) |_**Do zrobienia**_ |
 |`GET` | `localhost:8011/search/:country` | Aplikacja zwraca dane dla podanego kraju - dla całego okresu | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-:country) |_**Do zrobienia**_ |
 |`GET` | `localhost:8011/search/:country/deaths` | Aplikacja zwraca całkowitą zgonów dla podanego kraju - dla całego okresu | --- |_**Do zrobienia**_ |
-|`GET` | `localhost:8011/search/:country/deaths?from=date1&to=date2` | Aplikacja zwraca całkowitą zgonów dla podanego kraju - dla całego okresu | --- |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country/deaths?from=date1&to=date2` | Aplikacja zwraca całkowitą zgonów dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ |
