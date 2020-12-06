@@ -14,3 +14,5 @@ Lista dostępnych API
 |`GET` | `localhost:8011/search/:country/total?from=date1&to=date2` | Aplikacja zwraca całkowitą liczbę przypadków zachorowań dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ |
 |`GET` | `localhost:8011/search/:country/deaths` | Aplikacja zwraca całkowitą liczbę zgonów dla podanego kraju dla całego okresu | --- |_**Do zrobienia**_ |
 |`GET` | `localhost:8011/search/:country/deaths?from=date1&to=date2` | Aplikacja zwraca całkowitą liczbę zgonów dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country/recovered` | Aplikacja zwraca całkowitą liczbę wyzdrowień dla podanego kraju dla całego okresu | --- |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country/recovered?from=date1&to=date2` | Aplikacja zwraca całkowitą liczbę wyzdrowień dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ |
