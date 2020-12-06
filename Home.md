@@ -4,10 +4,11 @@ Lista dostępnych API
 | Metoda | URL | Opis | Opis szczegółowy | Status |
 | --- | --- | --- | --- | --- |
 |`POST` | `localhost:8011/account/users` | Stwórz nowego użytkownika| --- |Zrealizowano w podstawowym zakresie |
-|`GET` | `localhost:8011/account/users/:id` | Zwróć użytkownika o podanym ID | --- | **Do zrobienia** |
-|`PUT` | `localhost:8011/account/users/:id` | Edytuj użytkownika o podanym ID | --- | **Do zrobienia** |
-|`DELETE` | `localhost:8011/account/users/:id` | Usuń użytkownika o podanym ID | --- | **Do zrobienia** |
+|`GET` | `localhost:8011/account/users/:id` | Zwróć użytkownika o podanym ID | --- | _**Do zrobienia**_ |
+|`PUT` | `localhost:8011/account/users/:id` | Edytuj użytkownika o podanym ID | --- | _**Do zrobienia**_ |
+|`DELETE` | `localhost:8011/account/users/:id` | Usuń użytkownika o podanym ID | --- | _**Do zrobienia**_ |
 |`POST` | `localhost:8011/account/login` | Zaloguj się | --- |Zrealizowano w podstawowym zakresie |
-|`GET` | `localhost:8011/search/countries` | Zwraca listę dostępnych krajów jakie obsługuje aplikacja | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-countries) |Do zrobienia |
-|`GET` | `http://localhost:8011/search/:country` | Aplikacja zwraca dane dla podanego kraju - dla całego okresu | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-:country) |Do zrobienia |
-|`GET` | `http://localhost:8011/search/:country` | Aplikacja zwraca dane dla podanego kraju - dla całego okresu | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-:country) |Do zrobienia |
+|`GET` | `localhost:8011/search/countries` | Zwraca listę dostępnych krajów jakie obsługuje aplikacja | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-countries) |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country` | Aplikacja zwraca dane dla podanego kraju - dla całego okresu | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-:country) |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country` | Aplikacja zwraca dane dla podanego kraju - dla całego okresu | [Link](https://github.com/bartoszkordek/CovidTracker/wiki/search-:country) |_**Do zrobienia**_ |
+|`GET` | `localhost:8011/search/:country/deaths` | Aplikacja zwraca całkowitą zgonów dla podanego kraju - dla całego okresu | --- |_**Do zrobienia**_ |
