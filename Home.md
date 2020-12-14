@@ -16,3 +16,9 @@ Lista dostępnych API
 |`GET` | `localhost:8011/search/:country/deaths?from=date1&to=date2` | Aplikacja zwraca całkowitą liczbę zgonów dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ | 2 |
 |`GET` | `localhost:8011/search/:country/recovered` | Aplikacja zwraca całkowitą liczbę wyzdrowień dla podanego kraju dla całego okresu | --- |_**Do zrobienia**_ | 2 |
 |`GET` | `localhost:8011/search/:country/recovered?from=date1&to=date2` | Aplikacja zwraca całkowitą liczbę wyzdrowień dla podanego kraju z podanego okresu | --- |_**Do zrobienia**_ | 2 |
+
+
+1. Data podana w formacie yyyy-MM-dd (np. 2020-12-31).
+1. Państwo podane w kodzie trzyliterowym (np. pol dla Polski, patrz [link](https://abbreviations.yourdictionary.com/articles/country-abbreviations.html?fbclid=IwAR0BPOxHdyA3N1LMzNfPxSOtop4KHPuYal-GYOLUIEmxB7cwW18iM5w_R1w)).
+1. API dla poszczególnych mikroserwisów nasłuchujących na zewnętrznych API jest identyczne jak powyższe (z pominięciem ścieżek zaczynających się od `account`).
+1. Odpowiedzi zwracane przez poszczególne mikroserwisy nasłuchujące powinny podążać za jednym schematem.
