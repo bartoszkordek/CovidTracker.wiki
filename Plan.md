@@ -11,7 +11,7 @@
 ?9. discoverability and runtime reconfiguration (znajdowanie w inny sposób niż IP, Docker Swarm?)\
 10. stream and batch data processing (Apache Spark)
 
-(`+` zrealizowane, `-` do zrobienia, '?' być może do zrobienia)
+(`+` zrealizowane, `-` do zrobienia, `?` być może do zrobienia)
 
 ## Podział prac:
 
