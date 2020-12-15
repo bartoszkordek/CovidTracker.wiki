@@ -16,9 +16,9 @@
 ## Podział prac:
 
 #### Grzegorz:
-- Zipkin/Sleuth (4?)
+- ~~Zipkin/Sleuth (4?)~~
 - ELK? (8)
-- apicom microservice
+- covid19apicom-listener microservice
 
 #### Bartosz:
 - ELK? (8)
