@@ -21,7 +21,7 @@
 - covid19apicom-listener microservice
 
 #### Bartosz:
-- ELK? (8)
+- ~~ELK? (8)~~
 - CRUD user
 - Postman e2e (5)
 - tracking-narrative microservice
