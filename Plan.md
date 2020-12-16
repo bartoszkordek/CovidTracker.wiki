@@ -17,7 +17,7 @@
 
 #### Grzegorz:
 - ~~Zipkin/Sleuth (4?)~~
-- ELK? (8)
+- ~~ELK? (8)~~
 - covid19apicom-listener microservice
 
 #### Bartosz:
