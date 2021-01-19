@@ -7,7 +7,7 @@
 -5. performance, resiliency and end2end tests (end2end soap ui/jmeter)\
 6. Chaos testing (Chaos monkey, raczej się nie uda)\
 -7. containers orchestration and scalability (Kubernetes, problem z Eureką/reverse proxy?)\
--8. log processing, auditing and alerting (ELK)\
++8. log processing, auditing and alerting (ELK)\
 ?9. discoverability and runtime reconfiguration (znajdowanie w inny sposób niż IP, Docker Swarm?)\
 10. stream and batch data processing (Apache Spark)
 
