@@ -4,7 +4,21 @@
 **O projekcie**
 * [Uczestnicy](https://github.com/bartoszkordek/CovidTracker/wiki/Uczestnicy)
 * [Technologie](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie)
-* [Architektura](https://github.com/bartoszkordek/CovidTracker/wiki/Architektura)
+* Koncepcja systemu
+  * [Cel projektu](https://github.com/bartoszkordek/CovidTracker/wiki/Architektura)
+  * [Lista wymagań]()
+  * [Główni aktorzy w systemie]()
+  * [Propozycja architektury]()
+  * [Propozycje technologii]()
+* Analiza wymagań
+  * [Analiza zadania]()
+  * [Wymagania funkcjonalne]()
+  * [Wymagania niefunkcjonalne]()
+  * [Przypadki użycia]()
+  * [Architektura systemu]()
+  * [Diagramy klas, komponentów, sekwencji]()
+  * [Struktura danych]()
+  * [Planowane testy]()
 
 **Uruchamianie**
 * [Uruchamianie w Dockerze]()
