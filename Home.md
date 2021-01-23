@@ -1,3 +1,21 @@
+## O projekcie
+Projekt jest realizowany w ramach przedmiotu **Technologie aplikacji internetowych** na kierunku **Informatyka** na studiach niestacjonarnych w roku akademickim **2020/2021** na Wydziale Informatyki, Elektroniki i Telekomunikacji Akademii Górniczo-Hutniczej im. St. Staszica w Krakowie.
+
+## Cel projektu
+Celem projektu jest zaimplementowanie systemu w architekturze mikroserwisowej [technologii].
+
+## Punkty do zrealizowania
+1. Architektura mikroserwiowa.
+1. Konteneryzacja.
+1. Zapewnienie bezpieczeństwa aplikacji oraz testowanie.
+1. Śledzenie i monitorowanie wydajności.
+1. Testy wydajności, odporności oraz end-to-end.
+1. Chaos testing.
+1. Orkiestracja kontenerów oraz skalowalność.
+1. Przetwarzanie logów, audyt i alarmowanie.
+1. Wykrywalność i rekonfiguracja środowiska wykonawczego.
+1. Przetwarzanie strumieniowe i wsadowe
+
 Welcome to the CovidTracker wiki!
 
 Lista dostępnych API
