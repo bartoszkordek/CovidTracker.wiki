@@ -2,8 +2,8 @@
 * [Home](https://github.com/bartoszkordek/CovidTracker/wiki/)
  
 **O projekcie**
-* [Uczestnicy](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Uczestnicy)
-* [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+* [Uczestnicy](https://github.com/bartoszkordek/CovidTracker/wiki/Uczestnicy)
+* [Technologie](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie)
 * [Architektura](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
 
 **Uruchamianie i testowanie**
