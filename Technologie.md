@@ -13,5 +13,5 @@ Do zrealizowania naszego projektu wybraliśmy następujące technologie:
 * RabbitMQ
 #### Przetwarzanie logów, wyszukiwanie oraz wizualizacja: 
 * ElasticStack: Elasticsearch, Logstash i Kibana
-### Śledzenie i monitorowanie wydajności
+#### Śledzenie i monitorowanie wydajności
 * Zipkin
