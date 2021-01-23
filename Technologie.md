@@ -1,4 +1,3 @@
-## Technologie
 Do zrealizowania naszego projektu wybraliśmy następujące technologie: 
 #### Front-end: 
 * brak, zapytania wysyłane za pomocą programu klienta API np. Postman
