@@ -2,7 +2,7 @@
 Projekt jest realizowany w ramach przedmiotu **Technologie aplikacji internetowych** na kierunku **Informatyka** na studiach niestacjonarnych w roku akademickim **2020/2021** na Wydziale Informatyki, Elektroniki i Telekomunikacji Akademii Górniczo-Hutniczej im. St. Staszica w Krakowie.
 
 ## Cel projektu
-Celem projektu jest zaimplementowanie systemu w architekturze mikroserwisowej [technologii](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie).
+Celem projektu jest zaimplementowanie systemu w architekturze mikroserwisowej. Zrealizowany z wykorzystaniem następujących [technologii](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie).
 
 ## Punkty do zrealizowania
 1. Architektura mikroserwiowa.
