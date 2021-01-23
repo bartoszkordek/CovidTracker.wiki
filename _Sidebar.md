@@ -6,11 +6,17 @@
 * [Technologie](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie)
 * [Architektura](https://github.com/bartoszkordek/CovidTracker/wiki/Architektura)
 
-**Uruchamianie i testowanie**
-* [Uruchamiania w Dockerze]()
-* [Tworzenie nowego użytkownika]()
-* [Logowanie]()
-* [Logowanie]()
+**Uruchamianie**
+* [Uruchamianie w Dockerze]()
+* [Udostępniane endpointy]()
+
+**Testowanie**
+1. [Wykonywanie zapytań bez autoryzacji]()
+1. [Tworzenie nowego użytkownika]()
+1. [Logowanie]()
+1. [Wyszukiwanie danych]()
+1. [Równoważenie obciążenia]()
+1. [Serwer konfiguracyjny]()
 
 **API wraz z objaśnieniem**
 * [Tworzenie nowego użytkownika]()
