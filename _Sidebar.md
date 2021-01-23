@@ -5,7 +5,7 @@
 * [Uczestnicy](https://github.com/bartoszkordek/CovidTracker/wiki/Uczestnicy)
 * [Technologie](https://github.com/bartoszkordek/CovidTracker/wiki/Technologie)
 * Koncepcja systemu
-  * [Cel projektu]()
+  * [Cel projektu](https://github.com/bartoszkordek/CovidTracker/wiki/Cel-projektu)
   * [Lista wymagań]()
   * [Główni aktorzy w systemie]()
   * [Propozycja architektury]()
