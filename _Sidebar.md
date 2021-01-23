@@ -1,0 +1,18 @@
+**Wiki**
+* [Home](https://github.com/bartoszkordek/CovidTracker/wiki/)
+ 
+**O projekcie**
+* [Uczestnicy](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Uczestnicy)
+* [Technologie](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+* [Architektura](https://github.com/gzacharski/AGH-Bazy-danych/wiki/Technologie)
+
+**Uruchamianie i testowanie**
+* [Uruchamiania w Dockerze]()
+* [Tworzenie nowego użytkownika]()
+* [Logowanie]()
+* [Logowanie]()
+
+**API wraz z objaśnieniem**
+* [Tworzenie nowego użytkownika]()
+* [Logowanie]()
+* [Logowanie]()
